@@ -9,3 +9,15 @@
 ***
 
 ![Use-Case Diagram 3](https://github.com/muhamed-hassan/hiring-system-example/assets/17825804/26c936c9-e08e-433a-870b-8b4eae3780a8)
+
+***
+***
+***
+***
+
+Maintaining data for [privacy](https://en.wikipedia.org/wiki/Information_privacy) and [confidentiality](https://en.wikipedia.org/wiki/Confidentiality) purposes
+:
+
+* [International Privacy Law](https://en.wikipedia.org/wiki/Privacy_law) AND
+
+* [International Information Privacy Law](https://en.wikipedia.org/wiki/Information_privacy_law)
