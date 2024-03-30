@@ -47,7 +47,7 @@ The main reason behind corrupted terrorists from military and police officers pe
 
 3. His father/mother do not get involved in [dirty business](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Bad-examples-of-parents) as private-sector ❌.
 
-4. His body is clean which should be a non-smoker person AND not a drunker AND non-drugs addicted.
+4. His body is clean ✅ 💯 which should be a non-smoker person ❌ AND not a drunker ❌ AND non-drugs addicted ❌.
 
 **`Life advice:`** If you plan to [marry](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Illegal-Marriage#legal-marriage-) someone, then it's better to work in jobs other than military and police ones because it won't be suitable for a married person to be a good fair rational husband. Just imagine the unplanned misery worldwide. 
 
