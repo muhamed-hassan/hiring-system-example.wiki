@@ -43,6 +43,7 @@ The main reason behind corrupted terrorists from military and police officers pe
 
 * Their [address](https://en.wikipedia.org/wiki/Address) (criminal locations as private houses AKA The RABBLE عشش البلطجية الرعاع الحثالة عديمى القيمة), the correct ✅ 💯 criteria is where they reside in a legal flat purchased legally from the government where his father SHOULD be a legal employee working in the governmental entities or in the economical entities.
   - Those are called the agents of terror-gangs globally which when get a job, it starts to do nasty things as bringing the entity down and threating all of its employees using various ways AKA إمتداد الجماعات الإرهابية فى شكل موظفين بالدولة
+  - They're marked by unusual life style, when you can find them have private-cars that are funded via those terror-gangs. While the work itself has its own transportation. How the fuck ????
 
 * A [legally working](https://github.com/muhamed-hassan/safe_planet/wiki/Legal-working-conditions-globally-as-a-HUMAN) father and mother.
 
