@@ -41,14 +41,14 @@ A citizen shall not save or ask for any documents from the government for its pe
 
 The main reason behind corrupted terrorists from military and police officers per country came from the selection process where their enrolment-application should be eliminated based on:
 
-1. Their [address](https://en.wikipedia.org/wiki/Address) (criminal locations as private houses AKA The RABBLE عشش البلطجية الرعاع الحثالة عديمى القيمة), the correct ✅ 💯 criteria is where they reside in a legal flat purchased legally from the government where his father SHOULD be a legal employee working in the governmental entities or in the economical entities.
+* Their [address](https://en.wikipedia.org/wiki/Address) (criminal locations as private houses AKA The RABBLE عشش البلطجية الرعاع الحثالة عديمى القيمة), the correct ✅ 💯 criteria is where they reside in a legal flat purchased legally from the government where his father SHOULD be a legal employee working in the governmental entities or in the economical entities.
   - Those are called the agents of terror-gangs globally which when get a job, it starts to do nasty things as bringing the entity down and threat all of its employees using various ways AKA إمتداد الجماعات الإرهابية فى شكل موظفين بالدولة
 
-2. A [legally working](https://github.com/muhamed-hassan/safe_planet/wiki/Legal-working-conditions-globally-as-a-HUMAN) father and mother.
+* A [legally working](https://github.com/muhamed-hassan/safe_planet/wiki/Legal-working-conditions-globally-as-a-HUMAN) father and mother.
 
-3. His father/mother do not get involved in [dirty business](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Bad-examples-of-parents) as `private-sector` ❌ (criminal locations as private houses AKA The RABBLE عشش البلطجية الرعاع الحثالة عديمى القيمة).
+* His father/mother do not get involved in [dirty business](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Bad-examples-of-parents) as `private-sector` ❌ (criminal locations as private houses AKA The RABBLE عشش البلطجية الرعاع الحثالة عديمى القيمة).
 
-4. His [body is clean ✅ 💯](https://github.com/muhamed-hassan/hiring-system-example/wiki/Honorable-examples-of-healthy-clean-bodies) which should be a non-smoker person ❌ AND not a drunker ❌ AND non-drugs addicted ❌.
+* His [body is clean ✅ 💯](https://github.com/muhamed-hassan/hiring-system-example/wiki/Honorable-examples-of-healthy-clean-bodies) which should be a non-smoker person ❌ AND not a drunker ❌ AND non-drugs addicted ❌.
 
 **`Life advice:`** If you plan to [marry 🛡 ⚠](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Illegal-Marriage#legal-marriage-) someone, then it's better to work in jobs **OTHER THAN** military and police ones because it won't be suitable for a married person to be a good-fair-rational-husband. Just imagine the unplanned misery worldwide. 
 
