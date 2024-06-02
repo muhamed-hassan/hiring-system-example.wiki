@@ -1,14 +1,6 @@
 # `Overview about required functionality:`
 
-![Use-Case Diagram 1](https://github.com/muhamed-hassan/hiring-system-example/assets/17825804/ac734972-f1cd-4cde-8be1-772f08e2d98f)
-
-***
-
-![Use-Case Diagram 2](https://github.com/muhamed-hassan/hiring-system-example/assets/17825804/4ace3689-231b-447e-bfd5-64f32676c533)
-
-***
-
-![Use-Case Diagram 3](https://github.com/muhamed-hassan/hiring-system-example/assets/17825804/26c936c9-e08e-433a-870b-8b4eae3780a8)
+![Use Case Diagram - ministry of manpower](https://github.com/muhamed-hassan/hiring-system-example/assets/17825804/0eafb427-b45f-4a81-b411-15eb467ab713)
 
 ***
 ***
