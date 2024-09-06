@@ -42,7 +42,7 @@ The main reason behind corrupted terrorists from military and police officers pe
 
 * A [legally working](https://github.com/muhamed-hassan/safe_planet/wiki/Legal-working-conditions-globally-as-a-HUMAN) father and mother.
 
-* His father/mother do not get involved in [dirty business](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Bad-examples-of-parents) as `private-sector` ❌ (criminal locations as private houses AKA The RABBLE عشش البلطجية الرعاع الحثالة عديمى القيمة).
+* His father/mother do not get involved in **dirty business** as [`private-sector`](https://github.com/muhamed-hassan/safe_planet/wiki/mercenaries-of-private%E2%80%90sector) ❌ (criminal locations as private houses AKA The RABBLE عشش البلطجية الرعاع الحثالة عديمى القيمة).
 
 * His [body is clean ✅ 💯](https://github.com/muhamed-hassan/hiring-system-example/wiki/Honorable-examples-of-healthy-clean-bodies) which should be a non-smoker person ❌ AND not a drunker ❌ AND non-drugs addicted ❌.
 
