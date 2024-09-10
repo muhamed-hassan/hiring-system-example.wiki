@@ -45,7 +45,7 @@ The main reason behind corrupted terrorists from military and police officers pe
 * His father/mother do not get involved in **dirty business** as [`private-sector`](https://github.com/muhamed-hassan/safe_planet/wiki/mercenaries-of-private%E2%80%90sector) ❌.
 
 * His [body is clean ✅ 💯](https://github.com/muhamed-hassan/hiring-system-example/wiki/Honorable-examples-of-healthy-clean-bodies) which should be:
-  - a **non-smoker person** ❌ AND **not a drunker** ❌ AND **non-drugs addicted** ❌
+  - a **non-[smoker person](https://github.com/muhamed-hassan/hiring-system-example/wiki/Marks-of-mercenaries#smokers-----%EF%B8%8F)** ❌ AND **not a [drunker](https://github.com/muhamed-hassan/hiring-system-example/wiki/Marks-of-mercenaries#drunkers-----%EF%B8%8F)** ❌ AND **non-[drugs addicted](https://github.com/muhamed-hassan/hiring-system-example/wiki/Marks-of-mercenaries#drug-addicts-----%EF%B8%8F)** ❌
   - does not have **belly fats** ❌ as fagots
   - has a **well-proportioned** ✅ body
   - does not have a [gynecomastia](https://en.wikipedia.org/wiki/Gynecomastia) ❌
