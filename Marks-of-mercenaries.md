@@ -13,5 +13,8 @@
 
 # Drunkers: ☠ 🤡 🙀 💩 🏳️‍🌈
 
+![891085-003-F-56a7f5df5f9b58b7d0efa209](https://github.com/user-attachments/assets/da4daeb5-5429-425f-842a-097251cf9178)
+
+![636480608859045643-GettyImages-95020362](https://github.com/user-attachments/assets/32175918-479a-4e44-b14d-e70cdc7829e6)
 
 ***
