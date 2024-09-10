@@ -1,3 +1,3 @@
-# Drug addicts:
+# Drug addicts: ☠ 🤡 🙀 💩 🏳️‍🌈
 
 TODO
