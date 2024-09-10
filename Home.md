@@ -44,7 +44,10 @@ The main reason behind corrupted terrorists from military and police officers pe
 
 * His father/mother do not get involved in **dirty business** as [`private-sector`](https://github.com/muhamed-hassan/safe_planet/wiki/mercenaries-of-private%E2%80%90sector) ❌.
 
-* His [body is clean ✅ 💯](https://github.com/muhamed-hassan/hiring-system-example/wiki/Honorable-examples-of-healthy-clean-bodies) which should be a non-smoker person ❌ AND not a drunker ❌ AND non-drugs addicted ❌.
+* His [body is clean ✅ 💯](https://github.com/muhamed-hassan/hiring-system-example/wiki/Honorable-examples-of-healthy-clean-bodies) which should be:
+  - a non-smoker person ❌ AND not a drunker ❌ AND non-drugs addicted ❌.
+  - does not have belly fats ❌ as fagots
+  - has a well-proportioned ✅ body
 
 **`Life advice:`** If you plan to [marry 🛡 ⚠](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Illegal-Marriage#legal-marriage-) someone, then it's better to work in jobs **OTHER THAN** military and police ones because it won't be suitable for a married person to be a good-fair-rational-husband. Just imagine the unplanned misery worldwide. 
 
