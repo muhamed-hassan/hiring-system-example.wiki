@@ -21,3 +21,12 @@
 ![636480608859045643-GettyImages-95020362](https://github.com/user-attachments/assets/32175918-479a-4e44-b14d-e70cdc7829e6)
 
 ***
+
+# Belly fats: ☠ 🤡 🙀 💩 🏳️‍🌈
+
+![1_Y6b9KoH8AZ27YFW1gEPpIg](https://github.com/user-attachments/assets/69310c85-0a64-4951-91bd-04c1595d89ac)
+
+![GFQDm1vWcAEVmsF](https://github.com/user-attachments/assets/a3813779-17d9-48ef-ac2e-522867071c19)
+
+***
+
