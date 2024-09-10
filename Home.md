@@ -46,7 +46,7 @@ The main reason behind corrupted terrorists from military and police officers pe
 
 * His [body is clean ✅ 💯](https://github.com/muhamed-hassan/hiring-system-example/wiki/Honorable-examples-of-healthy-clean-bodies) which should be:
   - a **non-[smoker person](https://github.com/muhamed-hassan/hiring-system-example/wiki/Marks-of-mercenaries#smokers-----%EF%B8%8F)** ❌ AND **not a [drunker](https://github.com/muhamed-hassan/hiring-system-example/wiki/Marks-of-mercenaries#drunkers-----%EF%B8%8F)** ❌ AND **non-[drugs addicted](https://github.com/muhamed-hassan/hiring-system-example/wiki/Marks-of-mercenaries#drug-addicts-----%EF%B8%8F)** ❌
-  - does not have **belly fats** ❌ as fagots
+  - does not have **[belly fats](https://github.com/muhamed-hassan/hiring-system-example/wiki/Marks-of-mercenaries#belly-fats-----%EF%B8%8F)** ❌ as fagots
   - has a **well-proportioned** ✅ body
   - does not have a [gynecomastia](https://en.wikipedia.org/wiki/Gynecomastia) ❌
   - does not have a [lipedema](https://en.wikipedia.org/wiki/Lipedema) ❌ AKA **buttock fat accumulation disease**
