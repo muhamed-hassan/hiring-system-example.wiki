@@ -30,3 +30,9 @@
 
 ***
 
+# Buttock fat accumulation disease: ☠ 🤡 🙀 💩 🏳️‍🌈
+
+![2126a3bca3686ddace5bd68027_high](https://github.com/user-attachments/assets/5e6e13e6-4c0c-4c02-8191-6868d9c12ed4)
+
+***
+
