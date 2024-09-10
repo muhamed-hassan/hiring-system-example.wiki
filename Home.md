@@ -47,10 +47,11 @@ The main reason behind corrupted terrorists from military and police officers pe
 * His [body is clean ✅ 💯](https://github.com/muhamed-hassan/hiring-system-example/wiki/Honorable-examples-of-healthy-clean-bodies) which should be:
   - a **non-[smoker person](https://github.com/muhamed-hassan/hiring-system-example/wiki/Marks-of-mercenaries#smokers-----%EF%B8%8F)** ❌ AND **not a [drunker](https://github.com/muhamed-hassan/hiring-system-example/wiki/Marks-of-mercenaries#drunkers-----%EF%B8%8F)** ❌ AND **non-[drugs addicted](https://github.com/muhamed-hassan/hiring-system-example/wiki/Marks-of-mercenaries#drug-addicts-----%EF%B8%8F)** ❌
   - does not have **[belly fats](https://github.com/muhamed-hassan/hiring-system-example/wiki/Marks-of-mercenaries#belly-fats-----%EF%B8%8F)** ❌ as fagots
-  - has a **well-proportioned** ✅ body
+  - a **well-proportioned** ✅ body
   - does not have a [gynecomastia](https://en.wikipedia.org/wiki/Gynecomastia) ❌
   - does not have a [lipedema](https://en.wikipedia.org/wiki/Lipedema) ❌ AKA **buttock fat accumulation disease**
-  - does not have a **thinness disease**
+  - does not have a **thinness disease** ❌
+  - does not wear [**glasses**](https://en.wikipedia.org/wiki/Glasses) ❌ and will not have to do it
 
 **`Life advice:`** If you plan to [marry 🛡 ⚠](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Illegal-Marriage#legal-marriage-) someone, then it's better to work in jobs **OTHER THAN** military and police ones because it won't be suitable for a married person to be a good-fair-rational-husband. Just imagine the unplanned misery worldwide. 
 
