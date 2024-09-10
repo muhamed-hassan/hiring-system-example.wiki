@@ -49,6 +49,7 @@ The main reason behind corrupted terrorists from military and police officers pe
   - does not have belly fats ❌ as fagots
   - has a well-proportioned ✅ body
   - does not have a [gynecomastia](https://en.wikipedia.org/wiki/Gynecomastia) ❌
+  - does not have a [Lipedema](https://en.wikipedia.org/wiki/Lipedema) ❌ AKA **buttock fat accumulation disease**
 
 **`Life advice:`** If you plan to [marry 🛡 ⚠](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Illegal-Marriage#legal-marriage-) someone, then it's better to work in jobs **OTHER THAN** military and police ones because it won't be suitable for a married person to be a good-fair-rational-husband. Just imagine the unplanned misery worldwide. 
 
