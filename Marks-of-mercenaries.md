@@ -8,4 +8,10 @@
 
 # Drug addicts: ☠ 🤡 🙀 💩 🏳️‍🌈
 
-TODO
+
+***
+
+# Drunkers: ☠ 🤡 🙀 💩 🏳️‍🌈
+
+
+***
