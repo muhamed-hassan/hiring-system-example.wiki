@@ -8,6 +8,9 @@
 
 # Drug addicts: ☠ 🤡 🙀 💩 🏳️‍🌈
 
+![drug-addiction-header](https://github.com/user-attachments/assets/631d2567-c2be-478d-845d-5b24a5152a46)
+
+![1-Mens-Drug-Addiction-Rehab-](https://github.com/user-attachments/assets/5f4dee4b-84f8-498a-9219-16ba1c97dea7)
 
 ***
 
