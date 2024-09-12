@@ -40,25 +40,25 @@ The main reason behind corrupted terrorists from military and police officers pe
 
 ![st,small,845x845-pad,1000x1000,f8f8f8](https://github.com/muhamed-hassan/hiring-system-example/assets/17825804/49c1599b-5685-423e-a171-1c82084e2c4e)
 
-* A [legally working](https://github.com/muhamed-hassan/safe_planet/wiki/Legal-working-conditions-globally-as-a-HUMAN) father and mother.
+* His father and mother are not working ❌ in a [legal manner](https://github.com/muhamed-hassan/safe_planet/wiki/Legal-working-conditions-globally-as-a-HUMAN).
 
-* His father/mother do not get involved in **dirty business** as [`private-sector`](https://github.com/muhamed-hassan/safe_planet/wiki/mercenaries-of-private%E2%80%90sector) ❌.
+* His father / mother get involved in **dirty business** as [`private-sector`](https://github.com/muhamed-hassan/safe_planet/wiki/mercenaries-of-private%E2%80%90sector) ❌.
 
-* His [body is clean ✅ 💯](https://github.com/muhamed-hassan/hiring-system-example/wiki/Honorable-examples-of-healthy-clean-bodies)
+* His body is not clean ❌ as those [samples ✅ 💯](https://github.com/muhamed-hassan/hiring-system-example/wiki/Honorable-examples-of-healthy-clean-bodies)
 
-* He is a **non-[smoker person](https://github.com/muhamed-hassan/hiring-system-example/wiki/Marks-of-mercenaries#smokers-----%EF%B8%8F)** ❌ AND **not a [drunker](https://github.com/muhamed-hassan/hiring-system-example/wiki/Marks-of-mercenaries#drunkers-----%EF%B8%8F)** ❌ AND **non-[drugs addicted](https://github.com/muhamed-hassan/hiring-system-example/wiki/Marks-of-mercenaries#drug-addicts-----%EF%B8%8F)** ❌
+* His habbits as he is **a [smoker person](https://github.com/muhamed-hassan/hiring-system-example/wiki/Marks-of-mercenaries#smokers-----%EF%B8%8F)** ❌ OR **a [drunker](https://github.com/muhamed-hassan/hiring-system-example/wiki/Marks-of-mercenaries#drunkers-----%EF%B8%8F)** ❌ OR **[drugs addicted](https://github.com/muhamed-hassan/hiring-system-example/wiki/Marks-of-mercenaries#drug-addicts-----%EF%B8%8F)** ❌
 
-* He does not have **[belly fats](https://github.com/muhamed-hassan/hiring-system-example/wiki/Marks-of-mercenaries#belly-fats-----%EF%B8%8F)** ❌ as fagots
+* He has **[belly fats](https://github.com/muhamed-hassan/hiring-system-example/wiki/Marks-of-mercenaries#belly-fats-----%EF%B8%8F)** ❌ as fagots
 
-* He has a **well-proportioned** ✅ body
+* He has not a **well-proportioned** ❌ body
 
-* He does not have a [gynecomastia](https://en.wikipedia.org/wiki/Gynecomastia) ❌
+* He has a [gynecomastia](https://en.wikipedia.org/wiki/Gynecomastia) ❌
 
-* He does not have a [lipedema](https://en.wikipedia.org/wiki/Lipedema) ❌ AKA **buttock fat accumulation disease**
+* He has a [lipedema](https://en.wikipedia.org/wiki/Lipedema) ❌ AKA **buttock fat accumulation disease**
 
-* He does not have **thinness disease** ❌
+* He has a **thinness disease** ❌
 
-* He does not wear [**glasses**](https://en.wikipedia.org/wiki/Glasses) ❌ AND will not have to do it
+* He wears [**glasses**](https://en.wikipedia.org/wiki/Glasses) ❌
 
 **`Life advice:`** If you plan to [marry 🛡 ⚠](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Illegal-Marriage#legal-marriage-) someone, then it's better to work in jobs **OTHER THAN** military and police ones because it won't be suitable for a married person to be a good-fair-rational-husband. Just imagine the unplanned misery worldwide. 
 
