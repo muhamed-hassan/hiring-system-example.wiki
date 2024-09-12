@@ -29,7 +29,7 @@ A citizen shall not save or ask for any documents from the government for its pe
 
 ***
 
-**`FYI/FYA: 🧠 💪`** Working in police and military has another path because you should be a `well educated strong person` who shall pass through a certain physical tests to check his mental and physical strength not the current misery shit globally WITHOUT the need of a lot of this shitty paperwork as well.
+**`FYI/FYA: 🧠 💪`** Working in police and military has another path where you should be a `well educated strong person` who shall pass through a certain physical tests to check your [mental and physical strength](https://github.com/muhamed-hassan/safe_planet/wiki/Life-Skills) not the current misery shit globally WITHOUT the need of a lot of this shitty paperwork as well.
 
 **Preferred ✅ 💯** [hair cut and beard style](https://github.com/muhamed-hassan/hiring-system-example/wiki/hair-cut-and-beard-style-during-enrollment) during enrollment and after graduation from military faculties.
 
