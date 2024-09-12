@@ -31,7 +31,7 @@ A citizen shall not save or ask for any documents from the government for its pe
 
 **`FYI/FYA: 🧠 💪`** Working in police and military has another path because you should be a `well educated strong person` who shall pass through a certain physical tests to check his mental and physical strength not the current misery shit globally WITHOUT the need of a lot of this shitty paperwork as well.
 
-The main reason behind corrupted terrorists from military and police officers per country came from the selection process where their enrolment-application should be eliminated based on:
+The main reason behind corrupted terrorists from military and police officers per country came from the selection process where their enrollment-application should be eliminated based on:
 
 * Their [address](https://en.wikipedia.org/wiki/Address) (criminal locations as private houses AKA The RABBLE عشش البلطجية الرعاع الحثالة عديمى القيمة), the correct ✅ 💯 criteria is where they reside in a [legal flat](https://github.com/muhamed-hassan/safe_planet/wiki/Annual-announcements-regarding-housing) purchased legally from the government where his father SHOULD be a legal employee working in the governmental entities or in the economical entities.
   - Those are called the agents of terror-gangs globally which when get a job, it starts to do nasty things as bringing the entity down and threating all of its employees using various ways AKA إمتداد الجماعات الإرهابية فى شكل موظفين بالدولة
