@@ -68,7 +68,7 @@ The main reason behind corrupted terrorists from military and police officers pe
 
 ***
 
-Those mother fucker terrorists discredit both military and police per country due to their nasty characteristics. Just check those [honorable examples ✅ 💯](https://github.com/muhamed-hassan/hiring-system-example/wiki/Honorable-examples-of-healthy-clean-bodies) to be familiar of the difference besides the [war tools ✅ 💯](https://github.com/muhamed-hassan/hiring-system-example/wiki/War-tools) that get manufactured by them to preserve peace globally.
+Those mother fucker terrorists discredit both military and police per country due to their nasty characteristics. Just check those [honorable examples ✅ 💯](https://github.com/muhamed-hassan/hiring-system-example/wiki/Honorable-examples-of-healthy-clean-bodies) to be familiar of the difference besides the [samples of war tools ✅ 💯](https://github.com/muhamed-hassan/hiring-system-example/wiki/War-tools) that get manufactured by them to preserve peace globally.
 ***
 ***
 ***
