@@ -46,7 +46,7 @@ The main reason behind corrupted terrorists from military and police officers pe
 
 * His father / mother get involved in **dirty business** as [`private-sector`](https://github.com/muhamed-hassan/safe_planet/wiki/mercenaries-of-private%E2%80%90sector) ❌.
 
-* His body is not clean ❌ as those [samples ✅ 💯](https://github.com/muhamed-hassan/hiring-system-example/wiki/Honorable-examples-of-healthy-clean-bodies)
+* His body is not clean ❌.
 
 * His habbits as he is **a [smoker person](https://github.com/muhamed-hassan/hiring-system-example/wiki/Marks-of-mercenaries#smokers-----%EF%B8%8F)** ❌ OR **a [drunker](https://github.com/muhamed-hassan/hiring-system-example/wiki/Marks-of-mercenaries#drunkers-----%EF%B8%8F)** ❌ OR **[drugs addicted](https://github.com/muhamed-hassan/hiring-system-example/wiki/Marks-of-mercenaries#drug-addicts-----%EF%B8%8F)** ❌
 
@@ -68,6 +68,9 @@ The main reason behind corrupted terrorists from military and police officers pe
 
 `This simple process will take some time till the vanishment of the current fucken barbarians inside the governments globally.`
 
+***
+
+Those mother fucker terrorists discredit both military and police per country due to their nasty characteristics. Just check those [honorable examples ✅ 💯](https://github.com/muhamed-hassan/hiring-system-example/wiki/Honorable-examples-of-healthy-clean-bodies) to be familiar of the difference besides the [war tools ✅ 💯](https://github.com/muhamed-hassan/hiring-system-example/wiki/War-tools) that get manufactured by them to preserve peace globally.
 ***
 ***
 ***
