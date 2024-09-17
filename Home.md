@@ -46,8 +46,6 @@ The main reason behind corrupted terrorists from military and police officers pe
 
 * His father / mother get involved in **dirty business** as [`private-sector`](https://github.com/muhamed-hassan/safe_planet/wiki/mercenaries-of-private%E2%80%90sector) ❌.
 
-* His body is not clean ❌.
-
 * His habbits as he is **a [smoker person](https://github.com/muhamed-hassan/hiring-system-example/wiki/Marks-of-mercenaries#smokers-----%EF%B8%8F)** ❌ OR **a [drunker](https://github.com/muhamed-hassan/hiring-system-example/wiki/Marks-of-mercenaries#drunkers-----%EF%B8%8F)** ❌ OR **[drugs addicted](https://github.com/muhamed-hassan/hiring-system-example/wiki/Marks-of-mercenaries#drug-addicts-----%EF%B8%8F)** ❌
 
 * He has **[belly fats](https://github.com/muhamed-hassan/hiring-system-example/wiki/Marks-of-mercenaries#belly-fats-----%EF%B8%8F)** ❌ as fagots
