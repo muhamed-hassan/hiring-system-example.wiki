@@ -70,7 +70,7 @@ The main reason behind corrupted terrorists from military and police officers pe
 
 Those mother fucker terrorists discredit both military and police per country due to their nasty characteristics. Just check those [honorable examples ✅ 💯](https://github.com/muhamed-hassan/hiring-system-example/wiki/Honorable-examples-of-healthy-clean-bodies) to be familiar of the difference besides the [samples of war tools ✅ 💯](https://github.com/muhamed-hassan/hiring-system-example/wiki/War-tools) that get manufactured by them to preserve peace globally.
 
-Note for ignorant countryside savage dogs who make a lot of rumors. Military entity is not responsible of governing a country except there is a security chaos. The normal course is bringing a government official with certain qualifications, then it does not matter if it was male or female because it'll be fucked once it make a mistake. Just check your country and the other countries on the planet about "What is going to happen to the president once it make a mistake?".
+Note for ignorant countryside savage dogs who make a lot of rumors. Military entity is not responsible of governing a country except there is a security chaos. The normal course is bringing a government official with certain qualifications, then it does not matter if it was male or female because it'll be fucked once it make a mistake. Just check your country and the other countries on the planet about "What did happen to the president when it made a mistake?".
 
 ***
 ***
