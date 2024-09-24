@@ -32,6 +32,12 @@
 
 ![wp5257520](https://github.com/user-attachments/assets/e983217e-e519-4bb5-8b6b-e5083c80b0f0)
 
+![24JQAJFF5MI6VNDTASIFWGXYFM](https://github.com/user-attachments/assets/12657adf-4b20-4ca0-9683-b9e8819e98bf)
+
+![GettyImages-835559850-2](https://github.com/user-attachments/assets/b03f514c-e186-47af-907c-24b7180b8e3a)
+
+![emory-police-brutality_70427c](https://github.com/user-attachments/assets/a6f336ea-f5f4-48f1-8960-f9d6c36be983)
+
 ![1_2BfUymn_4rGbRqO8CpvsOw](https://github.com/muhamed-hassan/hiring-system-example/assets/17825804/b80471dc-c323-43be-8180-87dcccb322aa)
 
 ![di502p5-3c5f9409-c674-4f2a-af2d-04baaa1763da](https://github.com/user-attachments/assets/6142dc6f-5e0a-4241-988f-f0daec4f2c4b)
