@@ -60,6 +60,8 @@ The main reason behind corrupted terrorists from military and police officers pe
 
 * He wears [**glasses**](https://en.wikipedia.org/wiki/Glasses) ❌
 
+* He has [scars](https://en.wikipedia.org/wiki/Scar) on his body AKA a thug ❌
+
 **`Life advice:`** If you plan to [marry 🛡 ⚠](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Illegal-Marriage#legal-marriage-) someone, then it's better to work in jobs **OTHER THAN** military and police ones because it won't be suitable for a married person to be a good-fair-rational-husband. Just imagine the unplanned misery worldwide. 
 
 ***
