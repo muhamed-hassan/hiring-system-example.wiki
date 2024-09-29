@@ -66,6 +66,8 @@ The main reason behind terrorists from military and police officers per country 
 
 * He has a brain malfunctioning as [saying illogical unconnected things during his normal talking](https://en.wikipedia.org/wiki/Antisocial_personality_disorder) ❌
 
+* He can not read or write properly ❌
+
 **`Life advice:`** If you plan to [marry 🛡 ⚠](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Illegal-Marriage#legal-marriage-) someone, then it's better to work in jobs **OTHER THAN** military and police ones because it won't be suitable for a married person to be a good-fair-rational-husband. Just imagine the unplanned misery worldwide. 
 
 ***
