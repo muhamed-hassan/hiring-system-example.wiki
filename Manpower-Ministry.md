@@ -2,13 +2,15 @@
 
 # Ministry of Manpower shall held responsible of:
 
-* Delivering a [soft copy](https://www.dictionary.com/browse/soft-copy) of available legal jobs in the country with all details during the last year via a certain fees mailed as a [package](https://en.wikipedia.org/wiki/Parcel_post) from the nearest postal-office in a [pdf format](https://en.wikipedia.org/wiki/PDF) on a [usb-drive](https://en.wikipedia.org/wiki/USB_flash_drive) based on the `education level` NOT on the fucken rumors which made via [terrorists](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Bad-examples-of-parents) who do not know how to close the door while they're doing their shit 💩:
-  - Vocational education level
-  - University education level
-
 * Providing a hiring-system inside governmental education to its graduates from both:
   - [Vocational education degree](https://en.wikipedia.org/wiki/Vocational_education)
   - [University education degree](https://en.wikipedia.org/wiki/Bachelor%27s_degree) 
+
+* Dispatching the graduate from both [vocational education degree](https://en.wikipedia.org/wiki/Vocational_education) and [university education degree](https://en.wikipedia.org/wiki/Bachelor%27s_degree) to the vacant place based on its specialization using a hard-copy mail to its home.
+
+* Delivering a [soft copy](https://www.dictionary.com/browse/soft-copy) of available legal jobs in the country with all details during the last year via a certain fees mailed as a [package](https://en.wikipedia.org/wiki/Parcel_post) from the nearest postal-office in a [pdf format](https://en.wikipedia.org/wiki/PDF) on a [usb-drive](https://en.wikipedia.org/wiki/USB_flash_drive) based on the `education level` NOT on the fucken rumors which made via [terrorists](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Bad-examples-of-parents) who do not know how to close the door while they're doing their shit 💩:
+  - Vocational education level
+  - University education level
 
 * Auditing the variance in applying labor (employees) laws in action to preserve their rights.
 
