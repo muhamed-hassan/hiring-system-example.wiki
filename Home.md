@@ -1,4 +1,4 @@
-# `Overview about required functionality:`
+# [`Overview about required functionality:`](https://github.com/muhamed-hassan/hiring-system-example/wiki/Manpower-Ministry)
 
 ![Use Case Diagram - ministry of manpower](https://github.com/muhamed-hassan/hiring-system-example/assets/17825804/0eafb427-b45f-4a81-b411-15eb467ab713)
 
