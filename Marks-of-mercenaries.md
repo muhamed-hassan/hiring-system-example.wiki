@@ -24,6 +24,8 @@
 
 # Belly fats: ☠ 🤡 🙀 💩 🏳️‍🌈
 
+![Obesity6](https://github.com/user-attachments/assets/9f50e387-b934-448b-8410-896af0d8a843)
+
 ![1_Y6b9KoH8AZ27YFW1gEPpIg](https://github.com/user-attachments/assets/69310c85-0a64-4951-91bd-04c1595d89ac)
 
 ![GFQDm1vWcAEVmsF](https://github.com/user-attachments/assets/a3813779-17d9-48ef-ac2e-522867071c19)
