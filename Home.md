@@ -33,7 +33,7 @@ A citizen shall not save or ask for any documents from the government for its pe
 
 **Preferred ✅ 💯** [hair cut and beard style](https://github.com/muhamed-hassan/hiring-system-example/wiki/hair-cut-and-beard-style-during-enrollment) during enrollment and after graduation from military faculties.
 
-The main reason behind terrorists from military and police officers per country came from the selection process where their enrollment-application get accepted using a [**`bribery ❌`**](https://en.wikipedia.org/wiki/Bribery) to corrupted-officers while it should be eliminated based on:
+### The main reason behind terrorists from military and police officers per country came from the selection process where their enrollment-application get accepted using a [**`bribery ❌`**](https://en.wikipedia.org/wiki/Bribery) to corrupted-officers while it should be eliminated based on:
 
 * Their [address](https://en.wikipedia.org/wiki/Address) (criminal locations as private houses AKA The RABBLE عشش البلطجية الرعاع الحثالة عديمى القيمة), the correct ✅ 💯 criteria is where they reside in a [legal flat](https://github.com/muhamed-hassan/safe_planet/wiki/Annual-announcements-regarding-housing) purchased legally from the government where his father SHOULD be a legal employee working in the governmental entities or in the economical entities.
   - Those are called the agents of terror-gangs globally which when get a job, it starts to do nasty things as bringing the entity down and threating all of its employees using various ways AKA إمتداد الجماعات الإرهابية فى شكل موظفين بالدولة
