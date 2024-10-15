@@ -70,7 +70,7 @@ A citizen shall not save or ask for any documents from the government for its pe
 
 * He wears as thugs not the **`official uniform`** during his duty ❌
 
-* He produces thugs if he get married ❌
+* He produces thugs if he get [married to a person](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Signs-of-fake-women) ❌
 
 * He uses **religious symbols** as a cover to his nasty terror thoughts and doings ❌
   - Just think a bit about [extremists](https://en.wikipedia.org/wiki/Extremism) globally and WTF they're doing to their society
