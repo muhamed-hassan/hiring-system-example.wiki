@@ -89,6 +89,12 @@ Those mother fucker terrorists discredit both military and police per country du
 Note for ignorant countryside savage dogs who make a lot of rumors. Military entity is not responsible of governing a country except there is a security chaos. The normal course is bringing a government official with certain qualifications, then it does not matter if it was male or female because it'll be fucked once it make a mistake. Just check your country and the other countries on the planet about "What did happen to the president when it made a mistake?".
 
 ***
+
+# FYI:
+
+There is a **global corruption issue ☠ 💩 🏳️‍🌈 🛡 🚫 ❌** that occurs during the application to the military faculties (army and police), that forces you to wear [certain formal clothes ⚠](https://github.com/muhamed-hassan/hiring-system-example/wiki/Unnecessary-military-faculties-formal-clothes) in certain phases of the application process. While you shall attend during the tests wearing suitable clothes, just check this [guide ✅](https://github.com/muhamed-hassan/self-care/wiki/Clothes).
+
+***
 ***
 ***
 ***
