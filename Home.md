@@ -92,7 +92,7 @@ Note for ignorant countryside savage dogs who make a lot of rumors. Military ent
 
 # FYI:
 
-There is a **global corruption issue ☠ 💩 🏳️‍🌈 🛡 🚫 ❌** that occurs during the application to the military faculties (army and police), that forces you to wear [certain formal clothes ⚠](https://github.com/muhamed-hassan/hiring-system-example/wiki/Unnecessary-military-faculties-formal-clothes) in certain phases of the application process. While you shall attend during the tests wearing suitable clothes, just check this [guide ✅](https://github.com/muhamed-hassan/self-care/wiki/Clothes).
+There is a [**global corruption issue ☠ 💩 🏳️‍🌈 🛡 🚫 ❌**](https://github.com/muhamed-hassan/safe_planet/wiki/mercenaries-of-private%E2%80%90sector) that occurs during the application to the military faculties (army and police), that forces you to wear [certain formal clothes ⚠](https://github.com/muhamed-hassan/hiring-system-example/wiki/Unnecessary-military-faculties-formal-clothes) in certain phases of the application process. While you shall attend during the tests wearing suitable clothes, just check this [guide ✅](https://github.com/muhamed-hassan/self-care/wiki/Clothes).
 
 ***
 ***
