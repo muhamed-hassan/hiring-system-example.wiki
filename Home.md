@@ -33,7 +33,7 @@ A citizen shall not save or ask for any documents from the government for its pe
 
 **Preferred ✅ 💯** [hair cut and beard style](https://github.com/muhamed-hassan/hiring-system-example/wiki/hair-cut-and-beard-style-during-enrollment) during enrollment and after graduation from military faculties.
 
-It's nice 👌 to have a little bit of knowledge about [military-ranks](https://en.wikipedia.org/wiki/List_of_comparative_military_ranks) before moving on.
+It's nice 👌 to have a little bit of knowledge about [military-ranks](https://en.wikipedia.org/wiki/List_of_comparative_military_ranks) and a bit about different [divisions of army](https://en.wikipedia.org/wiki/Division_(military)) before moving on.
 
 ### The main reason behind terrorists from military and police officers per country came from the selection process where their enrollment-application get accepted using a [**`bribery ❌`**](https://en.wikipedia.org/wiki/Bribery) to corrupted-officers while it should be eliminated based on:
 
