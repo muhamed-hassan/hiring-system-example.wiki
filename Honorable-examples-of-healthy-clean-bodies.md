@@ -7,6 +7,13 @@
 ***
 ***
 
+# [United Nations peacekeeping](https://en.wikipedia.org/wiki/United_Nations_peacekeeping):
+
+## [North Atlantic Alliance](https://en.wikipedia.org/wiki/NATO):
+
+***
+***
+
 ![2GR5OYB64RBXDK6QVZYPF3WHCA](https://github.com/muhamed-hassan/hiring-system-example/assets/17825804/6f82d107-93aa-43f0-9576-83311014570c)
 
 ![H4DBADAITJBQRJV2XPMQ7JPRJU](https://github.com/muhamed-hassan/hiring-system-example/assets/17825804/089e5f81-84e1-4559-9b82-7436f48f3ddc)
