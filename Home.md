@@ -72,7 +72,7 @@ It's nice 👌 to have a little bit of knowledge about [military-ranks](https://
 
 * He wears as thugs not the **`official uniform`** during his duty ❌
 
-* He produces thugs if he get [married to a person](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Signs-of-fake-women) ❌
+* He produces thugs if he get [married to a person](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Signs-of-fake-women) ❌ AKA a [SLUT 🤪 🤐 🤓 🤡 😻 💘 💋 🖕](https://en.wikipedia.org/wiki/Slut)
   - He has illegitimate kids because he can not stay enough with this whore for stable sexual relationships due to the nature of the job of the security_authorities. She brought to him from the terror gangs that he works for. This whore might have other children without registration papers in a country. 
 
 * He uses **religious symbols** as a cover to his nasty terror thoughts and doings ❌
