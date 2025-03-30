@@ -44,4 +44,14 @@
 
 ***
 
-* [UN Careers](https://careers.un.org/home?language=en)
+# [UN Careers](https://careers.un.org/home)
+
+***
+
+**Used text 📝 to search in [google maps 🗺](https://en.wikipedia.org/wiki/Google_Maps) which you can find in [google search engine 🔍](https://en.wikipedia.org/wiki/Google_Search):** `united nations in <COUNTRY>`
+
+You can use [google maps 🗺](https://en.wikipedia.org/wiki/Google_Maps) via your cell-phone 📱 or your computer 💻 to get the below results to choose from:
+
+![image](https://github.com/user-attachments/assets/b97880a6-f7e9-40e8-9d3d-9ea7f563d55b)
+
+
