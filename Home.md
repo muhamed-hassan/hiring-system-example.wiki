@@ -120,4 +120,4 @@ There is a [**global corruption issue ☠ 💩 🏳️‍🌈 🛡 🚫 ❌**](h
 
 # [Useful 🌍 UN organizations ✅ 💯 to work for in your country.](https://github.com/muhamed-hassan/hiring-system-example/wiki/Available-UN-organizations)
 
-
+You can search for open vacancies based on your specialization. 
