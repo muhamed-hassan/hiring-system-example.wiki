@@ -111,4 +111,13 @@ There is a [**global corruption issue ☠ 💩 🏳️‍🌈 🛡 🚫 ❌**](h
 
 ![28d841fd-fa7f-44e9-b804-57ea19944052-marvel-universe-the-incredible-hulk-wallpaper-1](https://github.com/muhamed-hassan/hiring-system-example/assets/17825804/e5fd5da3-1968-4c16-b0fa-2abd90d56ae8)
 
+***
+***
+***
+***
+
+![Flag-United-Nations-Logo](https://github.com/user-attachments/assets/470dcf72-77a4-483a-b1ba-f5ffce8b7cf0)
+
+# [Useful 🌍 UN organizations ✅ 💯 to work for in your country.](https://github.com/muhamed-hassan/hiring-system-example/wiki/Available-UN-organizations)
+
 
