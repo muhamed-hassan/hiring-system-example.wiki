@@ -2,6 +2,8 @@
 
 ![Blog-Banner-Job-interview-questions](https://github.com/user-attachments/assets/a766b219-3812-4586-bb1d-7c7a85935723)
 
+![HD-wallpaper-job-interview-comedy-experience-funny-monday-talent](https://github.com/user-attachments/assets/82498c2f-9fb5-4282-b456-2d40f981dffe)
+
 ***
 ***
 
