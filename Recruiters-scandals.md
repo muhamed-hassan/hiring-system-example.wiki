@@ -2,6 +2,8 @@
 
 ![Blog-Banner-Job-interview-questions](https://github.com/user-attachments/assets/a766b219-3812-4586-bb1d-7c7a85935723)
 
+![grandcentr-5b61e6dbe84db9188631533146347](https://github.com/user-attachments/assets/c213ca4a-d3ec-4b15-a037-7cbcca385972)
+
 ***
 ***
 
