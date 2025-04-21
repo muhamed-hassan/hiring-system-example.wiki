@@ -2,9 +2,15 @@
 
 ![Blog-Banner-Job-interview-questions](https://github.com/user-attachments/assets/a766b219-3812-4586-bb1d-7c7a85935723)
 
+![adeb6fe4-37d4-423a-b62f-df7368ac2317](https://github.com/user-attachments/assets/641c6f5d-50bb-4e71-8ea0-7d906f837471)
+
 ![grandcentr-5b61e6dbe84db9188631533146347](https://github.com/user-attachments/assets/c213ca4a-d3ec-4b15-a037-7cbcca385972)
 
 ![anoc-Interview-Dress-Code-For-Males-and-Females-1600x900](https://github.com/user-attachments/assets/c9245bde-30b7-4ae0-806f-92942f05cbdf)
+
+![getty_522222209_262461](https://github.com/user-attachments/assets/bdf17c88-6005-462f-91b2-628e9db9ed11)
+
+![how-to-choose-a-job-interview-outfit-1920](https://github.com/user-attachments/assets/266bb676-f735-47b6-a052-0897328a66e5)
 
 ![maxresdefault](https://github.com/user-attachments/assets/b2482df7-f259-471b-8eba-9256f0a3a990)
 
