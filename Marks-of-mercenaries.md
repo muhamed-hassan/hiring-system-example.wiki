@@ -4,6 +4,8 @@
 
 ![pexels-somyadinkar-3545056](https://github.com/user-attachments/assets/5a47af5c-8066-4bfe-be92-4bf7a596c8ef)
 
+![yay-8168846-digital](https://github.com/user-attachments/assets/e26504ac-1ea9-4871-80ec-af8548a7c66d)
+
 ***
 
 # Drug addicts: ☠ 🤡 🙀 💩 🏳️‍🌈
