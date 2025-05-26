@@ -22,6 +22,8 @@
 
 ![636480608859045643-GettyImages-95020362](https://github.com/user-attachments/assets/32175918-479a-4e44-b14d-e70cdc7829e6)
 
+![women-drink-shots](https://github.com/user-attachments/assets/27087117-e260-43a5-803e-61ee121f71f8)
+
 ***
 
 # Belly fats: ☠ 🤡 🙀 💩 🏳️‍🌈
