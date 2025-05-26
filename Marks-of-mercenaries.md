@@ -34,6 +34,8 @@
 
 ![GFQDm1vWcAEVmsF](https://github.com/user-attachments/assets/a3813779-17d9-48ef-ac2e-522867071c19)
 
+![fashion-journal-plus-size-fashion-brands-business-mob](https://github.com/user-attachments/assets/8bf8afcd-0ffd-454b-9b0f-54de3baf8d90)
+
 ***
 
 # Buttock fat accumulation disease: ☠ 🤡 🙀 💩 🏳️‍🌈
