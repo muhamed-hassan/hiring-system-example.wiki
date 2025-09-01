@@ -46,8 +46,6 @@
 
 ![hand-to-hand-combat--portuguese-army-special-operations-13](https://github.com/user-attachments/assets/469e5187-9e97-47bb-a527-2f53c1074983)
 
-![call_of_1](https://github.com/user-attachments/assets/abca00dd-3355-4133-ba42-0b0711f7c83b)
-
 ![wp5257520](https://github.com/user-attachments/assets/e983217e-e519-4bb5-8b6b-e5083c80b0f0)
 
 ***
