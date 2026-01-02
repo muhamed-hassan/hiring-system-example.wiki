@@ -1,3 +1,7 @@
+![anonymus-quote-1920x1080](https://github.com/user-attachments/assets/01a483d6-452d-499a-96a5-5c66491e1d68)
+
+***
+
 # [`Overview about required functionality:`](https://github.com/muhamed-hassan/hiring-system-example/wiki/Manpower-Ministry)
 
 ![Use Case Diagram - ministry of manpower](https://github.com/muhamed-hassan/hiring-system-example/assets/17825804/0eafb427-b45f-4a81-b411-15eb467ab713)
