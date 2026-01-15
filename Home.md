@@ -7,6 +7,16 @@
 ![Use Case Diagram - ministry of manpower](https://github.com/muhamed-hassan/hiring-system-example/assets/17825804/0eafb427-b45f-4a81-b411-15eb467ab713)
 
 ***
+
+Funny 🤣 examples of non existent job titles 😻 around the globe 🌏 that hides the re-cycling of the fake money ☠️ 💩.
+
+* [Joke 1](https://youtu.be/8dQkhb2_WF0)
+
+* [Joke 2](https://youtu.be/tQxyOS9IeK8)
+
+* [Joke 3](https://youtu.be/TH370egHXAw)
+
+***
 ***
 ***
 ***
