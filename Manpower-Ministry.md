@@ -1,4 +1,6 @@
-![dhy27zt-36f737fa-06cb-4c0b-a679-a377a00c8bc9](https://github.com/user-attachments/assets/02c12a6e-14e0-4921-bd7b-7a6781006e65)
+![berlin_autumn_5k-2560x1440](https://github.com/user-attachments/assets/1f66d00e-299e-45bc-8c77-d6e59f73b435)
+
+***
 
 ![giphy](https://github.com/muhamed-hassan/safe_planet/assets/17825804/558ec349-0daa-4397-8162-f2385379bbdc)
 
@@ -21,6 +23,3 @@
 ***
 
 ![hiring-recruitment-open-vacancy-design-we-are-hiring-join-to](https://github.com/muhamed-hassan/safe_planet/assets/17825804/cf1a5519-1172-4daf-a3da-e94726c7cb78)
-
-![cq5dam web 1280 1280](https://github.com/muhamed-hassan/safe_planet/assets/17825804/3ceabbde-2bf9-49eb-acdb-29ebe9823395)
-
