@@ -18,6 +18,14 @@
 
 # [Army](https://en.wikipedia.org/wiki/Army)
 
+![781275](https://github.com/user-attachments/assets/cdb9957d-26ab-4eac-8dc8-bd7699510c2f)
+
+![HBO-146_kopia_-stor](https://github.com/user-attachments/assets/ce891b35-83a8-43f0-afa5-3b5bdf827e9f)
+
+![1159141](https://github.com/user-attachments/assets/5768b6f7-c081-4dc0-a6d0-a3b2ba40e1f5)
+
+![First-deliver-of-the-the-Infantry-Squad-Vehicle-GM-Defenses-first](https://github.com/user-attachments/assets/4093cc0b-024a-4302-befd-48ef1b629511)
+
 ![2GR5OYB64RBXDK6QVZYPF3WHCA](https://github.com/muhamed-hassan/hiring-system-example/assets/17825804/6f82d107-93aa-43f0-9576-83311014570c)
 
 ![H4DBADAITJBQRJV2XPMQ7JPRJU](https://github.com/muhamed-hassan/hiring-system-example/assets/17825804/089e5f81-84e1-4559-9b82-7436f48f3ddc)
