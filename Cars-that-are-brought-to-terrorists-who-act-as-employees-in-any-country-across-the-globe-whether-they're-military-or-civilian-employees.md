@@ -25,3 +25,24 @@
 # Luxury class:
 
 ![Suzuki-Alto-2009-1280-d7a6185f1978a6d053071604f03e2b0ad3](https://github.com/user-attachments/assets/40b0c714-c60d-4ada-b6df-e4f15541fc0b)
+
+![Renault-5_E-Tech-2025-1280-197d20cb6c5ec9976a4c0dbb605f8e9bcf](https://github.com/user-attachments/assets/5f86e6f2-7f0a-4cdc-b0f8-b0ed96f454d3)
+
+![1280px-Citroën_ë-C3_Aircross_IMG_3525](https://github.com/user-attachments/assets/37ff4082-83bc-4e20-bec8-cbbe64fa16b2)
+
+![2007_Peugeot_107_Urban_1 0_Front](https://github.com/user-attachments/assets/ded5835f-b1b3-4f25-a880-7a7ecd94b605)
+
+![2020_Volkswagen_ID 3_1st_Front](https://github.com/user-attachments/assets/406eabc5-6b1f-46d2-8952-06f5e63cfdde)
+
+![20200211-Fiat500-07](https://github.com/user-attachments/assets/f36e46b4-b453-4ab9-9ade-d8831da90a0a)
+
+![Ford_Fiesta_ST-Line_(VII,_Facelift)_–_f_30012023](https://github.com/user-attachments/assets/e0a267cb-0c50-4acd-a9b2-aa1a026759de)
+
+![Jeep-01-GQ-10Apr17_b](https://github.com/user-attachments/assets/2644634a-1062-4348-82ce-1be349d7fddb)
+
+![Kia-Sorento-2021-1280-f97637738aed1688d2906d91b05e65029a](https://github.com/user-attachments/assets/9b33b7e6-8e6c-40f2-8858-faa84c67127c)
+
+![Mercedes-Benz_W223_IMG_6663](https://github.com/user-attachments/assets/5147974a-d44d-4b33-8a9b-68b19655a79e)
+
+![Opel_Astra_1 2_Turbo_Ultimate_(L)_–_f_13122024](https://github.com/user-attachments/assets/f43ea3e9-01cb-4a95-a7dc-50d41fb8d1a9)
+
