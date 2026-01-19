@@ -43,6 +43,3 @@
 ![Kia-Sorento-2021-1280-f97637738aed1688d2906d91b05e65029a](https://github.com/user-attachments/assets/9b33b7e6-8e6c-40f2-8858-faa84c67127c)
 
 ![Mercedes-Benz_W223_IMG_6663](https://github.com/user-attachments/assets/5147974a-d44d-4b33-8a9b-68b19655a79e)
-
-![Opel_Astra_1 2_Turbo_Ultimate_(L)_–_f_13122024](https://github.com/user-attachments/assets/f43ea3e9-01cb-4a95-a7dc-50d41fb8d1a9)
-
