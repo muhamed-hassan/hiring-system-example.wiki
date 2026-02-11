@@ -84,7 +84,7 @@ It's nice 👌 to have a little bit of knowledge about [military-ranks](https://
 
 * He is suffering from [dog barking syndrome](https://github.com/muhamed-hassan/hiring-system-example/wiki/Dog-barking-syndrome) as thugs ❌
 
-* He has the [signs of fagots ❌](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Signs-of-fagots)
+* He has the [signs of fagots ❌](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Signs-of-faggots)
 
 * He has a brain malfunctioning as [saying illogical unconnected things during his normal talking](https://en.wikipedia.org/wiki/Antisocial_personality_disorder) ❌
 
