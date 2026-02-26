@@ -2,6 +2,8 @@
 
 ![2024_Chevrolet_Aveo_Sedán_LT_(Mexico)_front_view](https://github.com/user-attachments/assets/19a70c55-5780-4a81-9db1-cac84789146b)
 
+![Proton_S70_1 5_T_Flagship_–_f_13032025](https://github.com/user-attachments/assets/0ca7c9bf-bc7d-44d4-aeac-4556ddeff8a2)
+
 ![2000-daewoo-lanos-le](https://github.com/user-attachments/assets/500e9c8f-04cb-48b2-82d8-1d9e7a94175d)
 
 ![2022-geely-emgrand-l-01-1642991761](https://github.com/user-attachments/assets/611f12f3-1891-4691-a6f4-1f0599822027)
