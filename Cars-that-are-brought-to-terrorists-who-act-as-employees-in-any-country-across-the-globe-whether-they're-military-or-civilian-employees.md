@@ -48,3 +48,8 @@
 
 ![27327092_web1_TSR-2022-Mini-Cooper_front](https://github.com/user-attachments/assets/4f017a3e-a364-4267-b86b-acbab0499f47)
 
+![gm-fdf27b78-924e-44ee-96f8-920dd5b70d03-supermini-main](https://github.com/user-attachments/assets/7a738d47-0603-4a33-980d-b3bd572bca34)
+
+![best-supermini-mini-electric](https://github.com/user-attachments/assets/3d33f729-c2a6-4b66-9ee1-26e7889990ad)
+
+
