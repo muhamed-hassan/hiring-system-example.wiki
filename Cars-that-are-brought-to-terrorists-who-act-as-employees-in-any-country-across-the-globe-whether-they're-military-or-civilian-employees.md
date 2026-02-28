@@ -52,4 +52,6 @@
 
 ![best-supermini-mini-electric](https://github.com/user-attachments/assets/3d33f729-c2a6-4b66-9ee1-26e7889990ad)
 
+![2025 BMW 1 Series 120 in purple driving](https://github.com/user-attachments/assets/6b60222c-71fb-497d-913a-4cf93d617a48)
+
 
