@@ -35,9 +35,11 @@ Maintaining data for [privacy](https://en.wikipedia.org/wiki/Information_privacy
 ***
 ***
 
-🚨 [Samples of cars that are brought to terrorists ☠️ who act as employees 😻 🤐 🤓 😎 🤡 👩‍💼 👨‍💼 💋 💟 in any country across the globe 🌏 whether they're military or civilian employees.](https://github.com/muhamed-hassan/hiring-system-example/wiki/Cars-that-are-brought-to-terrorists-who-act-as-employees-in-any-country-across-the-globe-whether-they're-military-or-civilian-employees)
+🚨 [Samples of cars that are brought to terrorists ☠️ who act as employees 😻 🥳 🤐 🤓 😎 🤡 👩‍💼 👨‍💼 💋 💟 in any country across the globe 🌏 whether they're military or civilian employees.](https://github.com/muhamed-hassan/hiring-system-example/wiki/Cars-that-are-brought-to-terrorists-who-act-as-employees-in-any-country-across-the-globe-whether-they're-military-or-civilian-employees)
 
-You can find males ratio vs females ratio is 50/50 ✅ in any organization 🌏, when fairness ✅ of gender hiring is applied in work. Due to the global terrorism of feminism 💋 💟 🤓 😻 🤡 😈 🙊 🙉 🙈 🤥, you will find the females ratio exceeds 90% ❌ ☠️ 🚨 ⁉️.
+You can find males ♂️ ratio vs females ♀️ ratio is 50/50 ✅ in any organization 🌏, when fairness ✅ of gender hiring is applied in work. Due to the global terrorism of feminism 💋 💟 🥳 🤓 😻 🤡 😈 🙊 🙉 🙈 🤥, you will find the females ratio exceeds 90% ❌ ☠️ 🚨 ⁉️.
+
+Each citizen ✅ regardless of his/her gender should have an equal opportunity ✅ in education, work, monthly-salary, standard of living, ..., etc.
 
 ***
 
