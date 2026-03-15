@@ -1,5 +1,7 @@
 # Mother fuckers who came from countryside with fake money, It's a fucken non-sense waste of time ⁉️
 
+![gay-games-2014---opening-ceremony](https://github.com/user-attachments/assets/549806d8-b6f8-4817-ba8d-072c79679e28)
+
 ![wbibl4nlfnbjc0epxzyc](https://github.com/user-attachments/assets/332b980f-bfe6-4b19-9702-5774b6d3991f)
 
 ![1Q4A9283-scaled](https://github.com/user-attachments/assets/53603213-45e2-4450-a3c8-95bf6e8a6f7f)
