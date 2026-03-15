@@ -2,7 +2,7 @@
 
 ***
 
-# [`Overview about required functionality:`](https://github.com/muhamed-hassan/hiring-system-example/wiki/Manpower-Ministry)
+# [Overview about required functionality:](https://github.com/muhamed-hassan/hiring-system-example/wiki/Manpower-Ministry)
 
 ![Use Case Diagram - ministry of manpower](https://github.com/muhamed-hassan/hiring-system-example/assets/17825804/0eafb427-b45f-4a81-b411-15eb467ab713)
 
@@ -21,7 +21,7 @@ Funny 🤣 examples of non existent job titles 😻 around the globe 🌏 that h
 ***
 ***
 
-### [Recruitment](https://en.wikipedia.org/wiki/Recruitment):
+# [Recruitment](https://en.wikipedia.org/wiki/Recruitment):
 
 Maintaining data for [privacy](https://en.wikipedia.org/wiki/Information_privacy) and [confidentiality](https://en.wikipedia.org/wiki/Confidentiality) purposes
 :
