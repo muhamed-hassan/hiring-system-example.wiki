@@ -2,6 +2,8 @@
 
 ![gay-games-2014---opening-ceremony](https://github.com/user-attachments/assets/549806d8-b6f8-4817-ba8d-072c79679e28)
 
+![top-10-facts-about-cats-james-wellbeloved-uk_1738931443_1200x672_acf_cropped](https://github.com/user-attachments/assets/f14637dc-60aa-4b31-9742-ebeeb0183d3f)
+
 ![wbibl4nlfnbjc0epxzyc](https://github.com/user-attachments/assets/332b980f-bfe6-4b19-9702-5774b6d3991f)
 
 ![1Q4A9283-scaled](https://github.com/user-attachments/assets/53603213-45e2-4450-a3c8-95bf6e8a6f7f)
