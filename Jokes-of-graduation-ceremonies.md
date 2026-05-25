@@ -61,9 +61,3 @@
 ![Demi-Moore-x-Andie_1-d3ad27c26f714d5091983aac67a95024](https://github.com/user-attachments/assets/d972e7bd-ff04-4c8d-9a83-f118a9343fb4)
 
 ![Koraru_sustainable_swimwear](https://github.com/user-attachments/assets/d63c93fc-40bc-41fa-ba75-3e85130c84a1)
-
-![4ttttt](https://github.com/user-attachments/assets/45718899-2756-42af-8616-381c2990047e)
-
-![1680503337_hot-boombo-biz-p-naked-beach-barcelona-erotika-5](https://github.com/user-attachments/assets/9c348a0f-3e05-4eb5-a311-e30933cefd64)
-
-
