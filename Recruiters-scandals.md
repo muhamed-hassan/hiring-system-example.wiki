@@ -2,6 +2,8 @@
 
 ![01](https://github.com/user-attachments/assets/040ef45b-3e21-437e-9f72-b7c7d49a8f3d)
 
+![linkedin-statistics](https://github.com/user-attachments/assets/799a4c19-a3ce-47c2-904f-16b4464941c9)
+
 ![image-glassdoor](https://github.com/user-attachments/assets/54dc5b2b-aec8-480a-b3af-0a48d49cb39c)
 
 ![Blog-Banner-Job-interview-questions](https://github.com/user-attachments/assets/a766b219-3812-4586-bb1d-7c7a85935723)
@@ -20,6 +22,10 @@
 
 ***
 ***
+
+![1718171104357](https://github.com/user-attachments/assets/3e869f24-6751-42f8-97b5-fbc2ed67390b)
+
+![The-Ultimate-Guide-to-LGBTQIA-Jobs](https://github.com/user-attachments/assets/d29415a7-3298-47bb-b918-ebeaa00a2ed0)
 
 ![Office-Party-Dos-and-Donts](https://github.com/user-attachments/assets/af920307-c170-4991-a9a7-5fe89be5e53b)
 
