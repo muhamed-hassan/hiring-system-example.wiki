@@ -29,6 +29,31 @@
 
 ![Office-Party-Dos-and-Donts](https://github.com/user-attachments/assets/af920307-c170-4991-a9a7-5fe89be5e53b)
 
+***
+
+# Samples of integrating homosexual 🤡 🏳️‍🌈 💘 😻 🐷 💋 employees in the workplace globally 🌍 💩 👎 🖕 ❌:
+
+![Employes-profils-divers](https://github.com/user-attachments/assets/04e458b7-373b-4b32-b27d-b5b1cf946b00)
+
+![colleagues-watching-a-presentation-on-the-laptop](https://github.com/user-attachments/assets/5847ec02-2d37-4fc0-9819-0790458d0031)
+
+![group-of-diverse-team-members-scaled](https://github.com/user-attachments/assets/f1f0c6a7-b6d4-460f-b56c-ca4a4805fb2a)
+
+![lgbtq-workplace](https://github.com/user-attachments/assets/7a9f75c7-306b-4f5d-af7a-6a9574400153)
+
+![Team_is_working_in_the_office_meta](https://github.com/user-attachments/assets/ea9e4eb4-b283-489f-a2db-1a5cb847b533)
+
+![team-5614132_1920-min](https://github.com/user-attachments/assets/bdf31bfe-d998-4a17-8ca8-686ab344a14f)
+
+![TipstoCreateDiversityandInclusionintheWorkplace](https://github.com/user-attachments/assets/aadd09fe-f5b8-41dd-ac67-46000681430e)
+
+![AdobeStock_509537529_Diversity](https://github.com/user-attachments/assets/9b248725-f8ce-44a9-b049-633b2300b5c7)
+
+![Diversity-Meeting-woman](https://github.com/user-attachments/assets/0677a6f8-8700-4495-8305-69077a94f895)
+
+![colleagues-collaborating-in-a-vibrant-office-celeb](https://github.com/user-attachments/assets/ce6c1213-faf7-431b-a1ba-bf36ae08fbc1)
+
+***
 ![2](https://github.com/user-attachments/assets/407b7cff-7581-46dd-8155-4512b7fd897d)
 
 ![003](https://github.com/user-attachments/assets/af6edce4-e373-4455-a457-5a6511d0a917)
