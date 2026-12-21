@@ -32,6 +32,10 @@ How to find jobs easily, assuming the systems working as expected not by nepotis
 * You might have a recruitment platform in your country, then try to use it.
    - You should be able to find job postings as well NOT as the fucken case before.
 
+![Artificial_Intelligence_(AI)_for_a_Recruitment_Software](https://github.com/user-attachments/assets/4d0ab82d-051d-4ef8-89d2-f30a3aab36a1)
+
+![ai_recruitment_banner](https://github.com/user-attachments/assets/6d85a5cb-1f72-4698-b6dd-60c42f9bf49f)
+
 ***
 ***
 ***
