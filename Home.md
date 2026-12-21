@@ -36,6 +36,20 @@ How to find jobs easily, assuming the systems working as expected not by nepotis
 
 ![ai_recruitment_banner](https://github.com/user-attachments/assets/6d85a5cb-1f72-4698-b6dd-60c42f9bf49f)
 
+![iStock](https://github.com/user-attachments/assets/dbf261bc-eaa3-4048-a343-e08ae33f27e7)
+
+![let-candidates](https://github.com/user-attachments/assets/87057a88-564d-4a90-932b-2fed729a61c5)
+
+![Marriage-Minded](https://github.com/user-attachments/assets/0b28352d-952a-4315-b0c0-afa3ce12ca05)
+
+![nd-screening](https://github.com/user-attachments/assets/6eb7df8e-c187-471d-9dad-f26df7467d4e)
+
+![Stop_Recruiting](https://github.com/user-attachments/assets/7c5167d8-e04b-49aa-875c-7b22a565d4ef)
+
+![0_best](https://github.com/user-attachments/assets/414d65c0-787c-4cd2-88dc-b92421597474)
+
+![1777956686787](https://github.com/user-attachments/assets/3411867f-8dde-4537-8523-22eb145ce537)
+
 ***
 ***
 ***
