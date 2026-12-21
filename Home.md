@@ -17,6 +17,22 @@ Funny 🤣 examples of non existent job titles 😻 around the globe 🌏 that h
 * [Joke 3](https://youtu.be/TH370egHXAw)
 
 ***
+
+# Joke 🤣 number x of fake recruitment platforms 💩 in the era of the science fiction 😻 of vague and mysterious information technology:
+
+Examples: Linkedin, Bayt, Indeed, Seek, Ancor, Eures, Zhaopin, ..., etc.
+
+How to find jobs easily, assuming the systems working as expected not by nepotism 😻 ☠️ without using the **normal interviewing process ✅** and then stealing from a country 😻 ☠️?
+
+* Search for the IT companies in your country 🌏.
+
+* Get each company's page on linkedin.
+   - You should be able to find job postings NOT hiding them for fake employees (which are known as terrorists globally) or fake jobs with fake job titles that lacks the academic degree as the case globally 🌏 now of fake employees (they are not educated at all 😻 ☠️ 🥳 🤐 🤓 😎 🤡)
+
+* You might have a recruitment platform in your country, then try to use it.
+   - You should be able to find job postings as well NOT as the fucken case before.
+
+***
 ***
 ***
 ***
