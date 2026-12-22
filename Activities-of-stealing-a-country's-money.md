@@ -57,3 +57,17 @@
 ![1412ec7ee881](https://github.com/user-attachments/assets/093b4414-95de-4edb-9d8d-bca224acfc21)
 
 ![4cce9ce6043f8ba911](https://github.com/user-attachments/assets/a7c280c6-de9b-41e6-9d7e-c6e7c75addfc)
+
+![7-Helpful-Office-Catering](https://github.com/user-attachments/assets/02bc79a3-ce58-431f-a013-4170f110a3b2)
+
+![corporate-holiday](https://github.com/user-attachments/assets/5e564182-9eb5-4f6c-bcdb-dcd7774e5d92)
+
+![corporate-holiday](https://github.com/user-attachments/assets/366b8555-1209-4970-989a-7aca000a38da)
+
+![cover_34c](https://github.com/user-attachments/assets/ac73b6cc-8fe4-4504-8d82-41a6d031a794)
+
+![day6-cocktail-](https://github.com/user-attachments/assets/3ce26152-760c-425e-a404-ccc0c4bea0cb)
+
+![premium_photo](https://github.com/user-attachments/assets/241c7834-0c7c-457c-a0f9-8d6e5a4d694e)
+
+![puestos-carrito](https://github.com/user-attachments/assets/45969b15-57d2-43fa-bdcd-b1447e321bec)
