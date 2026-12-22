@@ -1,5 +1,7 @@
 # Team building activities: 🏳️‍🌈 💘 😻 ☠️ 💩 🥳 🤐 🤓 😎 🤡 💋 💟 ❌
 
+Samples of employing 🌏 the children 🥳 🏳️‍🌈 🤡 of the loyal employees (known as fake employees AKA terrorists) who do not have an academic degree at all AKA not educated as thugs in the streets. They bring them in without engaging them in any fucken interview process 💋 🏳️‍🌈.
+
 ![Communication-Team](https://github.com/user-attachments/assets/61809085-a427-486e-8fcc-43a86430b720)
 
 ![15-Fun](https://github.com/user-attachments/assets/67f4d075-afe6-4a93-ad41-4e2caa445983)
@@ -71,3 +73,13 @@
 ![premium_photo](https://github.com/user-attachments/assets/241c7834-0c7c-457c-a0f9-8d6e5a4d694e)
 
 ![puestos-carrito](https://github.com/user-attachments/assets/45969b15-57d2-43fa-bdcd-b1447e321bec)
+
+![Dubai_Corporate](https://github.com/user-attachments/assets/7fc07521-e0f9-4c56-85ca-4676c16b9284)
+
+![GettyImages](https://github.com/user-attachments/assets/005ff45d-c4d6-4b4d-a8ab-0af77890482b)
+
+![nye-all-br](https://github.com/user-attachments/assets/ef963bfa-24fa-4b4a-92f6-9cdfa7fd755d)
+
+![summer-team-buildin](https://github.com/user-attachments/assets/79a3230b-2833-4a0f-a9b1-1dd7671c0be0)
+
+![etroit’s+Tea](https://github.com/user-attachments/assets/e4e7d407-7b86-453c-87e4-1e723d1f8f5d)
