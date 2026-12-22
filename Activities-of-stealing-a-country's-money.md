@@ -1,6 +1,6 @@
 # Team building activities: 🏳️‍🌈 💘 😻 ☠️ 💩 🥳 🤐 🤓 😎 🤡 💋 💟 ❌
 
-Samples of employing 🌏 the children 🥳 🏳️‍🌈 🤡 of the loyal 😻 employees (known as fake employees AKA terrorists) who do not have an academic degree at all AKA not educated as thugs in the streets. They bring them in without engaging them in any fucken interview process 💋 🏳️‍🌈.
+Samples of employing 🌏 the children 🥳 🏳️‍🌈 🤡 of the loyal 😻 employees (known as fake employees ☠️ 💩 AKA terrorists) who do not have an academic degree at all AKA not educated as thugs in the streets. They bring them in without engaging them in any fucken interview process 💋 🏳️‍🌈.
 
 ![Communication-Team](https://github.com/user-attachments/assets/61809085-a427-486e-8fcc-43a86430b720)
 
