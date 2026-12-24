@@ -1,5 +1,7 @@
 # [The fucken 💩 global 🌍 impact of feminism phenomena 🤡 🏳️‍🌈 💘 😻 🐷 💋 👎 🖕 ❌](https://github.com/muhamed-hassan/self-care/wiki/Rumors-of-countryside-savage-dogs-about-menstrual):
 
+## [another way ❌ of stealing 🏳️‍🌈 a country's money globally 🌍. (It's just called an `HR RECRUITER ✅`)](https://github.com/muhamed-hassan/hiring-system-example/wiki/Another-way-of-stealing-a-country's-money-globally)
+
 ![01](https://github.com/user-attachments/assets/040ef45b-3e21-437e-9f72-b7c7d49a8f3d)
 
 ![linkedin-statistics](https://github.com/user-attachments/assets/799a4c19-a3ce-47c2-904f-16b4464941c9)
